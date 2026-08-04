@@ -95,9 +95,9 @@ function Contact() {
                     Interested in
                   </label>
                   <select id="brand" name="brand" className={fieldClass} defaultValue="LWP Live">
-                    <option>LWP Live</option>
+                    <option className="bg-surface text-foreground">LWP Live</option>
                     {BRANDS.map((b) => (
-                      <option key={b.slug}>{b.name}</option>
+                      <option key={b.slug} className="bg-surface text-foreground">{b.name}</option>
                     ))}
                   </select>
                 </div>

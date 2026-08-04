@@ -78,28 +78,31 @@
 }
 
 .light {
-  --background: oklch(0.985 0.003 250);
-  --foreground: oklch(0.18 0.03 265);
-  --surface: oklch(0.955 0.006 255);
-  --surface-2: oklch(0.925 0.009 255);
-  --card: oklch(1 0 0);
-  --card-foreground: oklch(0.18 0.03 265);
-  --popover: oklch(1 0 0);
-  --popover-foreground: oklch(0.18 0.03 265);
-  --primary: oklch(0.62 0.16 75);
-  --primary-foreground: oklch(0.99 0.002 250);
-  --secondary: oklch(0.93 0.008 255);
-  --secondary-foreground: oklch(0.18 0.03 265);
-  --muted: oklch(0.93 0.008 255);
-  --muted-foreground: oklch(0.40 0.025 260);
-  --accent: oklch(0.93 0.008 255);
-  --accent-foreground: oklch(0.18 0.03 265);
-  --gold: oklch(0.62 0.16 75);
-  --interactive: oklch(0.50 0.14 244);
-  --border: oklch(0.18 0.03 265 / 14%);
-  --input: oklch(0.18 0.03 265 / 20%);
-  --ring: oklch(0.62 0.16 75);
-  --shadow-soft: 0 16px 40px -20px oklch(0.18 0.03 265 / 0.15);
+  --background: oklch(0.978 0.008 85);
+  --foreground: oklch(0.20 0.025 60);
+  --surface: oklch(0.952 0.010 85);
+  --surface-2: oklch(0.925 0.012 85);
+  --card: oklch(0.990 0.005 85);
+  --card-foreground: oklch(0.20 0.025 60);
+  --popover: oklch(0.990 0.005 85);
+  --popover-foreground: oklch(0.20 0.025 60);
+  --primary: oklch(0.56 0.16 72);
+  --primary-foreground: oklch(0.985 0.005 85);
+  --secondary: oklch(0.940 0.010 85);
+  --secondary-foreground: oklch(0.20 0.025 60);
+  --muted: oklch(0.940 0.010 85);
+  --muted-foreground: oklch(0.42 0.030 65);
+  --accent: oklch(0.940 0.010 85);
+  --accent-foreground: oklch(0.20 0.025 60);
+  --gold: oklch(0.56 0.16 72);
+  --interactive: oklch(0.48 0.14 244);
+  --iksha: oklch(0.58 0.14 202);
+  --mineha: oklch(0.58 0.22 18);
+  --kalanation: oklch(0.58 0.16 74);
+  --border: oklch(0.20 0.025 60 / 12%);
+  --input: oklch(0.20 0.025 60 / 18%);
+  --ring: oklch(0.56 0.16 72);
+  --shadow-soft: 0 24px 50px -20px oklch(0.25 0.04 60 / 0.12);
 }
 
 .logo-light-img {
@@ -116,12 +119,17 @@
   display: none;
 }
 
-/* Minimize light mode bottom gradient shade over hero video & pictures */
-.light .hero-bottom-scrim {
-  background: linear-gradient(to top, oklch(0.985 0.003 250 / 0.2) 0%, transparent 20%) !important;
+/* Contrast Engineering: Directional gradient scrims for text-over-image legibility */
+.hero-bottom-scrim {
+  background: linear-gradient(to top, var(--background) 0%, color-mix(in oklab, var(--background) 85%, transparent) 40%, transparent 85%);
 }
-.light .page-hero-scrim {
-  background: linear-gradient(to top, oklch(0.985 0.003 250 / 0.35) 0%, transparent 45%) !important;
+
+.hero-left-scrim {
+  background: linear-gradient(to right, color-mix(in oklab, var(--background) 90%, transparent) 0%, color-mix(in oklab, var(--background) 65%, transparent) 45%, transparent 85%);
+}
+
+.page-hero-scrim {
+  background: linear-gradient(to top, var(--background) 0%, color-mix(in oklab, var(--background) 85%, transparent) 55%, color-mix(in oklab, var(--background) 45%, transparent) 100%);
 }
 
 

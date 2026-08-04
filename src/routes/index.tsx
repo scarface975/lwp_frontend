@@ -65,10 +65,10 @@ function Home() {
 
           {/* Dynamic Scroll Indicator shown when at top */}
           <div
-            className="pointer-events-none absolute inset-x-0 bottom-6 z-20 flex flex-col items-center gap-2 text-white/80 transition-opacity duration-300"
+            className="pointer-events-none absolute inset-x-0 bottom-0 z-20 flex flex-col items-center gap-2 pb-6 pt-10 text-foreground/90 transition-opacity duration-300 bg-gradient-to-t from-background/85 via-background/30 to-transparent"
             style={{ opacity: scrollY < 40 ? 1 - scrollY / 40 : 0 }}
           >
-            <span className="font-display text-xs font-medium tracking-[0.25em] uppercase text-white/90 drop-shadow-md">
+            <span className="font-display text-xs font-medium tracking-[0.25em] uppercase text-foreground/90 drop-shadow-md">
               Scroll to Explore
             </span>
             <ChevronDown className="size-5 animate-bounce text-gold drop-shadow-md" />
@@ -82,15 +82,15 @@ function Home() {
               pointerEvents: heroOpacity > 0.3 ? "auto" : "none",
             }}
           >
-            <div>
+            <div className="relative max-w-4xl rounded-3xl p-6 sm:p-8 -ml-6 sm:-ml-8 bg-[radial-gradient(ellipse_at_bottom_left,color-mix(in_oklab,var(--background)_90%,transparent)_0%,color-mix(in_oklab,var(--background)_50%,transparent)_60%,transparent_100%)]">
               <p className="eyebrow drop-shadow-xs">Laughing Water Productions</p>
-              <h1 className="mt-6 max-w-4xl text-[2.6rem] leading-[0.98] text-balance sm:text-6xl lg:text-[4.6rem] drop-shadow-sm">
+              <h1 className="mt-5 max-w-3xl text-[2.6rem] leading-[0.98] text-balance sm:text-6xl lg:text-[4.4rem] drop-shadow-sm">
                 Creating India's Most Memorable Experiences.
               </h1>
-              <p className="mt-7 max-w-2xl text-sm leading-relaxed text-foreground/85 font-medium sm:text-base drop-shadow-xs">
+              <p className="mt-6 max-w-2xl text-sm leading-relaxed text-foreground/85 font-medium sm:text-base drop-shadow-xs">
                 Government Events • Corporate Experiences • Concerts • Artist Management
               </p>
-              <div className="mt-10 flex flex-wrap gap-3">
+              <div className="mt-9 flex flex-wrap gap-3">
                 <CTALink to="/portfolio">Explore Our Work</CTALink>
                 <CTALink to="/contact" variant="outline">
                   Contact Us
@@ -257,10 +257,10 @@ function Home() {
                     loading="lazy"
                     className="aspect-4/3 w-full object-cover"
                   />
-                  <div className="absolute inset-0 bg-gradient-to-t from-background via-background/40 to-transparent" />
-                  <div className="absolute inset-x-0 bottom-0 p-6">
-                    <h3 className="text-xl leading-tight">{item.title}</h3>
-                    <p className="mt-2 line-clamp-2 text-sm leading-relaxed text-muted-foreground">
+                  <div className="absolute inset-x-0 bottom-0 h-[35%] bg-gradient-to-t from-background/90 via-background/40 to-transparent pointer-events-none" />
+                  <div className="absolute inset-x-3 bottom-3 rounded-xl bg-background/50 backdrop-blur-md border border-border/40 p-4 shadow-xs transition-colors group-hover:bg-background/75">
+                    <h3 className="text-lg font-bold leading-tight text-foreground">{item.title}</h3>
+                    <p className="mt-1.5 line-clamp-2 text-xs leading-relaxed text-muted-foreground">
                       {item.summary}
                     </p>
                   </div>

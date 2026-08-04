@@ -25,7 +25,8 @@ export function PageHero({
         height={1050}
         className="absolute inset-0 -z-10 size-full object-cover"
       />
-      <div className="page-hero-scrim absolute inset-0 -z-10 bg-gradient-to-t from-background via-background/75 to-background/35" />
+      <div className="page-hero-scrim absolute inset-0 -z-10 pointer-events-none" />
+      <div className="hero-left-scrim absolute inset-0 -z-10 pointer-events-none" />
       <div className="shell">
         <Reveal>
           <p className="eyebrow">{eyebrow}</p>

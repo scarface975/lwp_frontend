@@ -58,13 +58,6 @@ export function HeroVideo({
         <img src={poster} alt={alt} className="size-full object-cover" fetchPriority="high" />
       )}
 
-      {/*
-        Cinematic scrim over background video.
-        Ensures the background video remains punchy and high contrast
-        whether light or dark mode is selected.
-      */}
-      <div className="hero-bottom-scrim absolute inset-0 bg-gradient-to-t from-background via-black/40 to-black/20" />
-      <div className="absolute inset-0 bg-gradient-to-r from-black/50 via-black/15 to-transparent" />
     </div>
   );
 }

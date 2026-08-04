@@ -3,6 +3,7 @@ import { useEffect, useState } from "react";
 import { Menu, X } from "lucide-react";
 import { NAV } from "@/lib/site";
 import { CTALink } from "./CTA";
+import { ThemeToggle } from "./ThemeToggle";
 
 export function SiteHeader() {
   const [open, setOpen] = useState(false);
@@ -51,6 +52,7 @@ export function SiteHeader() {
         </nav>
 
         <div className="flex shrink-0 items-center gap-3">
+          <ThemeToggle />
           <CTALink to="/contact" variant="outline" className="hidden px-5 py-2.5 lg:inline-flex">
             Contact Us
           </CTALink>
